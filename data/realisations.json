@@ -1,0 +1,94 @@
+[
+  {
+    "id": "1",
+    "slug": "hangar-agricole-bayonne",
+    "title": "Hangar agricole - Bayonne",
+    "type": "agricole",
+    "lot": "charpente",
+    "location": "Bayonne (64)",
+    "year": 2023,
+    "description": "Construction d'un hangar agricole de 800m² avec charpente métallique et bardage.",
+    "context": "Projet de stockage pour exploitation agricole nécessitant un espace couvert important.",
+    "mission": "Conception, fabrication et pose de la charpente métallique, réalisation du bardage et de la couverture.",
+    "images": ["/images/realisations/hangar-1.jpg"],
+    "metierIds": ["construction-metallique", "clos-couvert-etancheite"]
+  },
+  {
+    "id": "2",
+    "slug": "extension-batiment-industriel-biarritz",
+    "title": "Extension bâtiment industriel - Biarritz",
+    "type": "industriel",
+    "lot": "charpente",
+    "location": "Biarritz (64)",
+    "year": 2023,
+    "description": "Extension de 500m² d'un bâtiment industriel avec structure métallique.",
+    "context": "Besoin d'agrandissement pour augmenter la capacité de production.",
+    "mission": "Étude, fabrication et pose de la structure métallique, réalisation du clos couvert.",
+    "images": ["/images/realisations/extension-1.jpg"],
+    "metierIds": ["construction-metallique"]
+  },
+  {
+    "id": "3",
+    "slug": "desamiantage-toiture-anglet",
+    "title": "Désamiantage toiture - Anglet",
+    "type": "industriel",
+    "lot": "desamiantage",
+    "location": "Anglet (64)",
+    "year": 2023,
+    "description": "Désamiantage complet d'une toiture industrielle de 1200m².",
+    "context": "Mise en sécurité d'un bâtiment industriel avant rénovation.",
+    "mission": "Désamiantage certifié avec évacuation conforme des déchets amiantés.",
+    "images": ["/images/realisations/desamiantage-1.jpg"],
+    "metierIds": ["desamiantage"]
+  },
+  {
+    "id": "4",
+    "slug": "portail-garde-corps-saint-jean-de-luz",
+    "title": "Portail et garde-corps - Saint-Jean-de-Luz",
+    "type": "tertiaire",
+    "lot": "metallerie",
+    "location": "Saint-Jean-de-Luz (64)",
+    "year": 2023,
+    "description": "Fabrication et pose de portail et garde-corps pour bâtiment tertiaire.",
+    "context": "Rénovation de l'accès principal d'un bâtiment tertiaire.",
+    "mission": "Conception sur-mesure, fabrication et pose de portail et garde-corps.",
+    "images": ["/images/realisations/metallerie-1.jpg"],
+    "metierIds": ["metallerie-serrurerie"]
+  },
+  {
+    "id": "5",
+    "slug": "renovation-charpente-urrugne",
+    "title": "Rénovation charpente - Urrugne",
+    "type": "agricole",
+    "lot": "charpente",
+    "location": "Urrugne (64)",
+    "year": 2022,
+    "description": "Rénovation complète de la charpente métallique d'un bâtiment agricole.",
+    "context": "Charpente vieillissante nécessitant une rénovation pour assurer la pérennité du bâtiment.",
+    "mission": "Diagnostic, renforcement et remplacement des éléments défectueux, traitement anti-corrosion.",
+    "images": ["/images/realisations/renovation-1.jpg"],
+    "metierIds": ["renovation-entretien", "construction-metallique"]
+  },
+  {
+    "id": "6",
+    "slug": "batiment-tertiaire-bayonne",
+    "title": "Bâtiment tertiaire - Bayonne",
+    "type": "tertiaire",
+    "lot": "charpente",
+    "location": "Bayonne (64)",
+    "year": 2022,
+    "description": "Construction neuve d'un bâtiment tertiaire de 600m² avec structure métallique.",
+    "context": "Projet de construction neuve pour bureaux et locaux commerciaux.",
+    "mission": "Conception complète, fabrication et pose de la structure métallique, clos couvert.",
+    "images": ["/images/realisations/tertiaire-1.jpg"],
+    "metierIds": ["construction-metallique", "clos-couvert-etancheite"]
+  }
+]
+
+
+
+
+
+
+
+
