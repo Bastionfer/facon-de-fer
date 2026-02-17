@@ -134,7 +134,7 @@ export default function AnimatedGreenFilament({
               strokeLinecap="round"
               strokeDasharray={path.dasharray}
               className="filament-animated"
-              opacity={path.opacity || 1}
+              opacity={'opacity' in path ? (path.opacity ?? 1) : 1}
               style={{
                 animationDelay: path.delay,
                 filter: index === 0 
@@ -142,7 +142,7 @@ export default function AnimatedGreenFilament({
                   : index === 1
                   ? 'drop-shadow(0 0 6px rgba(147, 193, 102, 0.6)) drop-shadow(0 0 3px rgba(147, 193, 102, 0.4))'
                   : 'drop-shadow(0 0 5px rgba(147, 193, 102, 0.5))',
-                opacity: path.opacity ? path.opacity * 0.9 : 0.85, /* Légère réduction d'opacité pour plus de discrétion */
+                opacity: 'opacity' in path && path.opacity ? path.opacity * 0.9 : 0.85, /* Légère réduction d'opacité pour plus de discrétion */
               }}
             />
           )
